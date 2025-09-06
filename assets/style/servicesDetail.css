@@ -1,0 +1,137 @@
+.service-details {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 100px 60px 60px 60px;
+  background: #f7f9fc;
+}
+/* Sidebar */
+.sidebar {
+  width: 25%;
+  color: #555;
+}
+.sidebar h4 {
+  background: #f39c12 none repeat scroll 0 0;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1.4em;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+.sidebar ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  border: 1px solid #ddd;
+}
+.sidebar ul li {
+  border-bottom: 1px dashed #ddd;
+  display: block;
+  margin-top: -1px;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  line-height: 1.7em;
+  font-weight: 400;
+  color: #687284;
+  padding: 10px;
+}
+.sidebar ul li a {
+  font-size: 14px;
+  color: #5d6b82;
+  text-decoration: none;
+}
+.sidebar ul li a:hover {
+  color: #f39c12;
+}
+/* services-content */
+.services-content {
+  width: 75%;
+}
+.services-content img {
+  width: 100%;
+  height: 410px;
+  margin-bottom: 40px;
+  object-fit: cover;
+}
+.services-content p {
+  margin: 0 0 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  line-height: 1.7em;
+  font-weight: 400;
+  color: #687284;
+}
+blockquote {
+  background: #f1f1f1 none repeat scroll 0 0;
+  border: 0 none;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.7em;
+  position: relative;
+  padding: 20px 30px;
+  text-transform: capitalize;
+  z-index: 1;
+  margin: 0 0 20px;
+  font-weight: 600;
+  color: #687284;
+}
+blockquote i {
+  color: #f39c12;
+  margin: 0 8px;
+}
+/* Bottom Section */
+.bottom-section {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+.bottom-img {
+  width: 50%;
+}
+.bottom-img img {
+  width: 100%;
+  max-width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.bottom-text {
+  width: 50%;
+}
+.bottom-text h3 {
+  margin-bottom: 30px;
+  color: #3c4a62;
+  font-weight: 700;
+  line-height: 1.4em;
+  text-transform: uppercase;
+  font-size: 24px;
+}
+.bottom-text ul {
+  margin-bottom: 20px;
+  list-style: none;
+}
+.input{
+  padding: 5px 0px 0 5px;
+  background-color: #fff;
+  border-radius: 4px;
+}
+.bottom-text ul li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bottom-text ul li i {
+  background: #f39c12 none repeat scroll 0 0;
+  color: #fff;
+  height: 30px;
+  font-size: 24px;
+  padding-top: 2px;
+  text-align: center;
+  -webkit-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+  width: 30px;
+}

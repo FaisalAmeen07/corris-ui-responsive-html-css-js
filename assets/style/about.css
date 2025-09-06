@@ -1,0 +1,303 @@
+.about-section1 {
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.about-section1 .overlay1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(29, 30, 39, 0.7), rgba(2, 20, 39, 0.7)),
+    url("/assets/images/slide_1.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 500px;
+  filter: grayscale(2%);
+}
+.about-section1 .banner-content1 {
+  margin-top: 70px;
+  position: relative;
+  z-index: 2;
+}
+.about-section1 h1 {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+.about-section1 p {
+  font-size: 14px;
+  color: #fff;
+  word-spacing: 4px;
+}
+.about-section1 p a {
+  color: #fff;
+  text-decoration: none;
+}
+.about-section1 p a:hover {
+  text-decoration: underline;
+}
+.about-section1 p span {
+  color: #fff;
+}
+
+/* services  */
+
+#light-services {
+  background: #f7f9fc;
+  padding: 100px 60px 100px 60px;
+}
+.services .section-header1 {
+  display: flex;
+  justify-content: center;
+}
+.services .header-text1 {
+  width: 50%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.services .section-header1 h2 {
+  display: inline-block;
+  font-size: 35px;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin-bottom: 50px;
+  color: #3c4a62;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+
+/* dashed border line */
+.services .section-header1 h2::before {
+  content: "";
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  border-bottom: 2px dashed #ccc;
+}
+
+/* yellow solid line */
+.services .section-header1 h2::after {
+  content: "";
+  position: absolute;
+  top: 59px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 3px;
+  background: #f39c12;
+}
+.image-content {
+  width: 95%;
+}
+.image-content img {
+  max-width: 100%;
+  width: auto;
+  height: 330px;
+  display: block;
+  margin-bottom: 10px;
+}
+.service-content1 {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+}
+/* why we choice */
+.whyWeChoose-container {
+  display: flex;
+  padding: 100px 70px;
+  gap: 30px;
+}
+.image-section img {
+  width: 560px;
+  height: 390px;
+  object-fit: cover;
+  object-position: top;
+}
+.content-section h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #2a2a2a;
+}
+.content-section h2 span {
+  color: #f9a602; /* Orange highlight */
+}
+/* aacordin */
+.custom-accordion .accordion-item {
+  padding: 10px 0;
+}
+.custom-accordion .accordion-header {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.custom-accordion .accordion-header .icon {
+  font-size: 25px;
+  font-weight: bold;
+  margin-right: 10px;
+  background-color: #f9a602;
+  color: white;
+  height: 30px;
+  width: 30px;
+  text-align: center;
+  padding-top: 3px;
+}
+.custom-accordion .accordion-body {
+  display: none;
+  margin-top: 20px;
+  color: #3c4a62;
+  line-height: 1.5;
+}
+.custom-accordion .accordion-item.active .accordion-body {
+  display: block;
+}
+/* accordin */
+.feature {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+.feature .icon-plus {
+  font-size: 20px;
+  width: 30px;
+  height: 30px;
+  background-color: #f9a602;
+  color: #fff;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  align-items: center;
+  margin-right: 15px;
+}
+.feature .icon {
+  width: 30px;
+  height: 30px;
+  background-color: #f9a602;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+.feature h3 {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 8px;
+}
+.feature p {
+  font-size: 14px;
+  color: #777;
+}
+
+/*+++++++++++++++++++++++++++++= Servises +++++++++++++++++++++++++++++++++++++*/
+.logistics {
+  background: #f7f9fc;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.logistics-left {
+  width: 35%;
+}
+.logistics-left h2 {
+  font-size: 32px;
+  padding-bottom: 15px;
+  color: #3c4a62;
+  font-weight: 700;
+  line-height: 1.4em;
+  text-transform: uppercase;
+}
+.logistics-left h2::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  border-bottom: 2px dashed #f39c12;
+  margin: 20px 0px;
+}
+.logistics-left p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #555;
+}
+.card-btn {
+  border-radius: 5px;
+  color: #fff;
+  display: inline-block;
+  padding: 10px 25px;
+  text-align: center;
+  border: none;
+  width: 140px;
+  text-decoration: none;
+  background: #5d6b82 none repeat scroll 0 0;
+}
+.logistics-right {
+  width: 65%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border: 1px solid #e0e0e0;
+}
+.box{
+  display: flex;
+  align-items: center;
+  padding: 40px 35px;
+  border: 1px solid #e0e0e0;
+  gap: 25px;
+  transition: all 0.3s ease 0s;
+}
+.box i {
+  font-size: 28px;
+  color: #f39c12;
+  border-right: 1px solid #ddd;
+  width: 50px;
+}
+.box h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.box p {
+  font-size: 13px;
+  color: #777;
+}
+.box:hover {
+  background: #f39c12;
+  color: #fff;
+}
+.box:hover i {
+  background: #f39c12;
+  color: #fff;
+}
+.box:hover p {
+  background: #f39c12;
+  color: #fff;
+}
+.box.active i {
+  color: #fff;
+}
+/* ############## logo Slider ###############3 */
+.logo-slides{
+margin: 100px 50px;
+text-align: center;
+}
+.logo-slider .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-slider .swiper-slide img {
+  /* max-height: 100px;   */
+  height: 140px;
+  width: auto;
+  object-fit: contain; 
+}

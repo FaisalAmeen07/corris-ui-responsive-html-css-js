@@ -1,0 +1,453 @@
+/* /*&&&&&&&&&&&&&&&&&&&&&&&7 for 1024 Screen &&&&&&&&&&&&&&&&&&&&&&&&7 */
+@media screen and (max-width: 1024px) {
+  .navbar {
+    padding: 10px 40px;
+  }
+  .nav-links li a {
+    padding: 19px 15px;
+    font-size: 14px;
+    letter-spacing: 0px;
+  }
+  header.sticky .navbar {
+    padding: 5px 40px;
+  }
+  .dropdown-menu {
+    top: 40px;
+  }
+  .dropdown-menu li a {
+    padding: 5px 20px;
+    display: block;
+    color: #fff;
+    border-bottom: 1px solid rgb(219, 216, 216);
+  }
+  .slide-content h1 {
+    font-size: 45px;
+  }
+  .center-content {
+    width: 75%;
+  }
+  /* #######cards section###### */
+  .blog-section {
+    padding: 100px 40px;
+  }
+  .blog-content {
+    padding: 30px 23px;
+  }
+  /* #######quote section###### */
+  .quote-form {
+    width: 82%;
+  }
+  .quote-section {
+    gap: 11%;
+    padding: 0px 40px 100px 40px;
+  }
+  .quote-content h2 {
+    font-size: 34px;
+  }
+  /* Services */
+  .services {
+    padding: 100px 30px 0px 30px;
+  }
+  .service-content {
+    gap: 1%;
+  }
+  .service-text {
+    width: 34%;
+    /* border: 3px solid #f39c12; */
+  }
+  .service-text h2 {
+    font-size: 28px;
+    /* border: 3px solid #f39c12; */
+  }
+  .service-right {
+    width: 65%;
+  }
+  .service-box {
+    top: -21px;
+    /* height: 420px; */
+  }
+  /*############################## overlay Section ###############################33*/
+  .about-section .overlay {
+    height: 350px;
+  }
+  .about-section h1 {
+    left: 5%;
+    width: 90%;
+  }
+  .testimonial-card {
+    color: rgba(0, 0, 0, 0.8);
+    padding: 0px 0px;
+    height: 100%;
+  }
+  /* ################ fotter ################## */
+  .footer {
+    padding: 70px 37px 0 37px;
+  }
+  .newsletter-form input {
+    height: 60px;
+    width: 300px;
+    font-size: 16px;
+  }
+ 
+}
+
+/*&&&&&&&&&&&&&&&&&&&&&&&7 for 768 Screen &&&&&&&&&&&&&&&&&&&&&&&&7 */
+@media screen and (max-width: 768px) {
+  .navbar {
+    padding: 10px 30px;
+    flex-wrap: nowrap;
+    position: relative;
+  }
+  header.sticky .navbar {
+    background: #111;
+    border-bottom: none;
+    padding: 10px 30px;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .icons {
+    display: none;
+  }
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    height: 260px;
+    width: 100%;
+    background: #000;
+    z-index: 1000;
+    flex-direction: column;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out;
+    border-top: 1px solid #ffb400;
+  }
+  .nav-links li {
+    border-bottom: 1px solid gray;
+    width: 100%;
+    background-color: #000;
+    padding: 10px;
+    outline: none;
+  }
+  .nav-links li a.active {
+    color: #fff;
+  }
+  .nav-links li a:hover {
+    color: #ffb400;
+  }
+  .nav-links.active {
+    max-height: 500px;
+  }
+  /*############3 slider########### */
+  .slide-content h1 {
+    font-size: 37px;
+  }
+  .center-content {
+    width: 90%;
+  }
+  /* ########### blogs ########### */
+  .blogs-div {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  .blog-section {
+    padding: 80px 25px;
+  }
+  #full-width {
+    width: 100%;
+  }
+  /* @@@@@@@@@@@@@@@@@@2 Quote Section */
+  .quote-section {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 25px 80px 25px;
+  }
+  .quote-form {
+    width: 100%;
+    margin-bottom: 50px;
+  }
+  /*############### Services ####################*/
+  .services {
+    padding: 70px 25px 0px 25px;
+  }
+  .services .header-text {
+    width: 100%;
+  }
+  .services .section-header h2 {
+    font-size: 35px;
+  }
+  .service-content {
+    flex-direction: column;
+  }
+  .service-text {
+    width: 100%;
+  }
+  .service-text h2 {
+    font-size: 28px;
+  }
+  .service-right {
+    width: 100%;
+    margin: 50px 0px;
+  }
+  .service-box {
+    width: 100%;
+  }
+  /* warehouse */
+  .left-image {
+    display: none;
+  }
+  .right-services {
+    padding: 80px 25px 40px 25px;
+    width: 100%;
+  }
+  .single-service {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* border: 3px solid red; */
+    margin-bottom: 50px;
+    padding-left: 0px;
+    position: relative;
+  }
+  .hex {
+    background-color: transparent;
+  }
+  .service-icon-hexagon {
+    left: 6px;
+    position: relative;
+    bottom: 8px;
+  }
+  /*%%%%%%%%%%%%%% features%%%%%%%%%%%% */
+  .features-image {
+    display: none;
+  }
+  .features-list {
+    padding: 0px 0px 0px 25px;
+    left: 0%;
+  }
+  .feature-item {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+  }
+  /*@@@@@@@@@@@@@@@@@@@ testimonial section @@@@@@@@@@@@@@@@@@@@@22 */
+  .testimonial-section {
+    padding: 80px 28px;
+  }
+  .testimonial-content img {
+    width: 180px;
+    height: 180px;
+  }
+  /* ################ fotter ################## */
+  .newsletter {
+    flex-direction: column;
+    margin-bottom: 40px;
+  }
+  .newsletter-form input {
+    width: 470px;
+  }
+  .newsletter-form button {
+    width: 30%;
+  }
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .footer-bottom p {
+    margin-bottom: 20px;
+  }
+}
+
+/*&&&&&&&&&&&&&&&&&&&&&&&7 for 425 Screen &&&&&&&&&&&&&&&&&&&&&&&&7 */
+@media (max-width: 426px) {
+  .navbar {
+    padding: 15px;
+  }
+  header.sticky .navbar {
+    padding: 15px;
+  }
+  /* ###########slider##########3 */
+ .slider-container{
+     min-height: 700px; 
+
+  }
+  .slide-content h1 {
+    font-size: 15px;
+  }
+  .center-content {
+    width: 100%;
+  }
+  .slider-arrows {
+    bottom: 15%;
+    right: 5%;
+  }
+  .btn {
+    padding: 12px 30px;
+    width: 94%;
+  }
+  /* ########### blogs ########### */
+  .blogs-div {
+    grid-template-columns: 1fr;
+  }
+  .blog-section {
+    padding: 50px 15px;
+  }
+  /* @@@@@@@@@@@@@@@@@@2 Quote Section */
+  .quote-section {
+    padding: 0px 15px 80px 15px;
+  }
+  .quote-form {
+    width: 100%;
+    margin-bottom: 50px;
+  }
+  .quote-content h2 {
+    font-size: 23px;
+  }
+  /*############### Services ####################*/
+  .services {
+    padding: 60px 15px 0px 15px;
+  }
+  .services .section-header h2 {
+    font-size: 24px;
+  }
+  .service-text h2 {
+    font-size: 25px;
+  }
+  /* warehouse */
+  .right-services {
+    padding: 80px 20px 40px 20px;
+    width: 100%;
+    margin-top: 37%;
+  }
+  .single-service {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 45px;
+    font-size: 12px;
+  }
+  .hex {
+    background-color: transparent;
+  }
+  .service-icon-hexagon {
+    left: 6px;
+    position: relative;
+    bottom: 1px;
+  }
+  /*%%%%%%%%%%%%%% features%%%%%%%%%%%% */
+  .features-section {
+    padding: 80px 0px 50px 0;
+  }
+  .features-list {
+    grid-template-columns: 1fr;
+    gap: 50px 0px;
+  }
+  .features-list {
+    padding: 0px 25px 0px 15px;
+  }
+  .feature-item {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+  }
+  /*############################## overlay Section ###############################33*/
+  .about-section .overlay {
+    height: 280px;
+  }
+  .about-section h1 {
+    left: 0%;
+    width: 100%;
+    font-size: 18px;
+  }
+  /* ################3 testemonial ################ */
+  .testimonial-section .section-header .header-text h2 {
+    font-size: 25px;
+  }
+  .testimonial-section {
+    padding: 40px 15px;
+  }
+  /* ################ fotter ################## */
+  .footer {
+    padding: 70px 17px 0 17px;
+  }
+  .newsletter-form {
+    justify-content: space-between;
+  }
+  .newsletter-form input {
+    height: 45px;
+    width: 240px;
+  }
+  .newsletter-form button {
+    height: 45px;
+    width: 34%;
+  }
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom p {
+    text-align: center;
+  }
+  .footer-col h3 {
+    margin-bottom: 20px;
+  }
+  .gallery {
+    margin-bottom: 20px;
+  }
+}
+/*&&&&&&&&&&&&&&&&&&&&&&&7 for 375 Screen &&&&&&&&&&&&&&&&&&&&&&&&7 */
+@media screen and (max-width: 376px) {
+  .slide-content h1 {
+    font-size: 15px;
+  }
+  .center-content {
+    width: 95%;
+  }
+  .slide-btn{
+     padding: 12px 20px;
+  }
+  /* @@@@@@@@@@@@ State @@@@@@@@@@@2 */
+  .quote-stats {
+    margin-top: 40px;
+  }
+  .rating {
+    gap: 7px;
+  }
+  .stat-box i {
+    font-size: 25px;
+  }
+  .service-text h2 {
+    text-align: center;
+    font-size: 20px;
+  }
+  .service-box {
+    color: #fff;
+    padding: 25px;
+    height: 405px;
+  }
+  #btn-hver-light {
+    width: 100%;
+  }
+  .btn-center {
+    width: 100%;
+  }
+  /*############################## overlay Section ###############################33*/
+  .about-section h1 {
+    left: 2%;
+    width: 96%;
+    font-size: 20px;
+  }
+  /* /*############################## fottor Section ###############################33*/
+  */ .newsletter-form input {
+    width: 20px;
+  }
+  .newsletter-form button {
+    padding: 12px;
+    width: 30%;
+  }
+}
